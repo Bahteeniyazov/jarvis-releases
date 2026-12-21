@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "2.5.0",
+  "versionCode": 32,
+  "versionName": "2.6.0",
   "url": "https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk",
-  "notes": "• Kalitlar Google akkauntingizda saqlanadi: qayta o'rnatsangiz yoki yangi telefonda o'zi tiklanadi\n• Yangi versiya chiqishi bilan bildirishnoma keladi\n• Klaviatura yozuv panelini to'smaydi\n• 📁 Fayllar va 🗓 Reja"
+  "notes": "• Yangi dizayn: qizil va sariq ranglar\n• 🔊 Ovozli javobni yoqish/o'chirish tugmasi (bosh ekranda, yuqorida)\n• Kalitlar Google akkauntingizda saqlanadi"
 }
