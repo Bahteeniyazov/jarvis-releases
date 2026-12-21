@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.6.0",
+  "versionCode": 33,
+  "versionName": "2.7.0",
   "url": "https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk",
-  "notes": "• Yangi dizayn: qizil va sariq ranglar\n• 🔊 Ovozli javobni yoqish/o'chirish tugmasi (bosh ekranda, yuqorida)\n• Kalitlar Google akkauntingizda saqlanadi"
+  "notes": "• 📎 Skrepka: xabar yozish joyidan fayl biriktiring va «PDF qil» yoki «xulosa ber» deb yozing\n• Ko'zni va asabni tinchlantiradigan yangi ranglar\n• 🔊 Ovozli javobni yoqish/o'chirish"
 }
