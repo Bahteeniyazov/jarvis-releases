@@ -3,7 +3,7 @@
 **Yuklab olish sahifasi:** https://dreammebel.github.io/jarvis-releases/
 
 **To'g'ridan-to'g'ri yuklab olish (eng oxirgi versiya):**
-https://github.com/dreammebel/jarvis-releases/releases/latest/download/Jarvis.apk
+https://dreammebel.github.io/jarvis-releases/Jarvis.apk
 
 ![QR kod](Jarvis-QR.png)
 
