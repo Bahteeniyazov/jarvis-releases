@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.8.0",
+  "versionCode": 36,
+  "versionName": "2.9.0",
   "url": "https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk",
-  "notes": "• 📋 Kalitlarni bir bosishda qo'yish (Sozlamalar)\n• 📎 Skrepka orqali fayl biriktirish\n• Tinchlantiruvchi ranglar"
+  "notes": "• Suhbat xotirasi: «yuqorida aytganimdek» deyishingiz mumkin\n• Bitta buyruqda bir nechta ish: har birining natijasi alohida aytiladi\n• Yangi bosh ekran: doira suhbatda kichrayadi, tugmalar ☰ menyuda\n• Yozuv maydoni birinchi bosishda yozadi"
 }
