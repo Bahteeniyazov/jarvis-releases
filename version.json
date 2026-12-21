@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.4.1",
+  "versionCode": 30,
+  "versionName": "2.4.2",
   "url": "https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk",
-  "notes": "• Yozayotganda klaviatura yozuv panelini to'sib qo'ymaydi\n\nAvvalgi yangilik (2.4.0): 📁 Fayllar (PDF, Word, Excel, rasm, skaner) va 🗓 Reja tuzish"
+  "notes": "• Yangilanishlar tezroq keladi\n• Klaviatura yozuv panelini to'smaydi\n• 📁 Fayllar (PDF, Word, Excel, rasm, skaner) va 🗓 Reja tuzish"
 }
