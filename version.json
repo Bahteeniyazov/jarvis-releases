@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "2.7.1",
+  "versionCode": 35,
+  "versionName": "2.8.0",
   "url": "https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk",
-  "notes": "• Barcha AI kalitlari (Groq, OpenRouter va b.) Google akkauntingizda saqlanadi\n• 📎 Skrepka: fayl biriktirib «PDF qil» yoki «xulosa ber» deng\n• Tinchlantiruvchi ranglar"
+  "notes": "• 📋 Kalitlarni bir bosishda qo'yish (Sozlamalar)\n• 📎 Skrepka orqali fayl biriktirish\n• Tinchlantiruvchi ranglar"
 }
