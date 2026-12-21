@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jarvis — yuklab olish</title>
+<meta name="description" content="Jarvis — Android uchun shaxsiy AI yordamchi. Yuklab oling, o'rnating va 2 daqiqada sozlang.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--card:#111a2e;--line:#24324f;--ink:#e6edf7;--muted:#8a99b5;--cyan:#22d3ee;--violet:#818cf8;--green:#34d399}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cyan)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(16px,5vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:56px 0 40px}
+.orb{width:min(320px,70vw);aspect-ratio:1;border-radius:50%;margin:0 auto;position:relative;
+ background:radial-gradient(circle at 35% 30%,#fff 0,#7ff0ff 14%,var(--cyan) 38%,#0b1226 72%);
+ box-shadow:0 0 80px 10px rgba(34,211,238,.35),0 0 0 18px rgba(34,211,238,.08),0 0 0 40px rgba(34,211,238,.04)}
+.orb::after{content:"";position:absolute;inset:-28px;border-radius:50%;border:2px solid rgba(34,211,238,.35);animation:p 3s ease-out infinite}
+@keyframes p{from{transform:scale(.9);opacity:1}to{transform:scale(1.25);opacity:0}}
+h1{font:700 clamp(40px,7vw,68px)/1 'Space Grotesk',sans-serif;letter-spacing:.18em;margin:0 0 12px}
+.lead{font-size:19px;color:var(--muted);max-width:34em}
+.dl{display:inline-flex;align-items:center;gap:12px;margin-top:24px;background:var(--cyan);color:#04121a;text-decoration:none;
+ font:700 19px 'Space Grotesk',sans-serif;padding:18px 28px;border-radius:18px;min-height:56px}
+.dl:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.meta{margin-top:10px;color:var(--muted);font-size:14px}
+.qr{background:#fff;border-radius:20px;padding:16px;width:fit-content;margin-top:28px}
+.qrlab{color:var(--muted);font-size:14px;margin-top:8px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.lead{margin:0 auto}.qr{margin:24px auto 0}.orbcell{order:-1}}
+</style>
+<header class="wrap hero">
+  <div>
+    <h1>JARVIS</h1>
+    <p class="lead">Android uchun shaxsiy AI yordamchi. Ovoz bilan telefonni boshqaradi, savollarga javob beradi, mustaqil ish, taqdimot va testlar tayyorlaydi. O'zbek tilida, bepul.</p>
+    <a class="dl" id="dl" href="https://github.com/dreammebel/jarvis-releases/releases/latest/download/Jarvis.apk">⬇ Yuklab olish (APK, 23 MB)</a>
+    <div class="meta">Android 8 va undan yuqori, 64-bit telefonlar uchun. iPhone'da ishlamaydi.</div>
+    <div class="qr" id="qr" aria-label="Shu sahifaning QR kodi"></div>
+    <div class="qrlab">Boshqa telefonda ochish uchun kamera bilan skanerlang</div>
+  </div>
+  <div class="orbcell"><div class="orb" role="img" aria-label="Jarvis belgisi"></div></div>
+</header>
+
+<style>
+.steps{padding:24px 0 40px}
+h2{font:700 clamp(28px,4vw,40px)/1.1 'Space Grotesk',sans-serif;margin:0 0 20px}
+ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;counter-reset:s}
+li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;counter-increment:s}
+li h3{margin:0 0 6px;font:700 19px 'Space Grotesk',sans-serif;display:flex;gap:10px;align-items:baseline}
+li h3::before{content:counter(s);color:var(--bg);background:var(--cyan);border-radius:50%;min-width:28px;height:28px;display:inline-grid;place-items:center;font-size:15px}
+li p{margin:0;color:var(--muted)}
+li b{color:var(--ink)}
+</style>
+<section class="wrap steps">
+  <h2>O'rnatish va sozlash</h2>
+  <ol>
+    <li><h3>Yuklab oling</h3><p>Yuqoridagi <b>«Yuklab olish»</b> tugmasini bosing. Fayl «Yuklanmalar» papkasiga tushadi.</p></li>
+    <li><h3>O'rnating</h3><p>Faylni oching. Telefon so'rasa: <b>«Noma'lum manbalardan o'rnatishga ruxsat»</b> bering.</p></li>
+    <li><h3>Play Protect ogohlantirsa</h3><p>Ilova Play Market'dan emasligi uchun ogohlantiradi. <b>«Baribir o'rnatish»</b> ni tanlang. Bloklasa: Play Market → profil → Play Protect → ⚙️ → tekshiruvni vaqtincha o'chiring, o'rnatgach qayta yoqing.</p></li>
+    <li><h3>Ro'yxatdan o'ting</h3><p>Jarvis'ni oching: ismingiz va shahringizni kiriting. Ma'lumotlar faqat telefoningizda saqlanadi.</p></li>
+    <li><h3>AI kalitini oling</h3><p><b>«Google bilan bepul kalit olish»</b> → <b>Create API key</b> → <b>Copy</b>. Jarvis'ga qayting — kalit o'zi qo'yiladi. Karta kerak emas.</p></li>
+    <li><h3>Ruxsatlarni yoqing</h3><p>Ro'yxatdagi har birini bosib yoqing. <b>«Cheklangan sozlama»</b> chiqsa: Sozlamalar → Ilovalar → Jarvis → ⋮ → «Cheklangan sozlamalarga ruxsat».</p></li>
+  </ol>
+</section>
+
+<style>
+.can{padding:8px 0 48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.can div{border-top:2px solid var(--violet);padding-top:12px}
+.can b{display:block;font:700 18px 'Space Grotesk',sans-serif}
+.can span{color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:14px}
+</style>
+<section class="wrap">
+  <h2>Nimalar qila oladi</h2>
+  <div class="can">
+    <div><b>«Hey Jarvis»</b><span>Ovoz bilan chaqiring: ilovalarni ochadi, yozadi, qidiradi.</span></div>
+    <div><b>Akademik</b><span>Mustaqil ish, referat (.docx), taqdimot (.pptx), test va krossvord.</span></div>
+    <div><b>Kundalik</b><span>Ob-havo, yangiliklar, kalendar, eslatmalar va ertalabki brifing.</span></div>
+    <div><b>Matn va marketing</b><span>Post, reklama, YouTube ssenariy va tabiiy uslubda qayta yozish.</span></div>
+  </div>
+</section>
+<footer class="wrap">Jarvis bepul AI xizmatlari (Google Gemini va boshqalar) bilan ishlaydi. Telefonni boshqarish uchun Maxsus imkoniyatlar ruxsatini so'raydi — xabar yuborish, to'lov yoki o'chirishdan oldin har doim sizdan tasdiq so'raydi. <a href="https://github.com/dreammebel/jarvis-releases/releases">Barcha versiyalar</a></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+  const url = location.protocol.startsWith('http') ? location.href.split('#')[0] : 'https://dreammebel.github.io/jarvis-releases/';
+  try { new QRCode(document.getElementById('qr'), { text: url, width: 200, height: 200, correctLevel: QRCode.CorrectLevel.M }); }
+  catch (e) { document.getElementById('qr').textContent = url; }
+}
+</script>
+</body>
+</html>
