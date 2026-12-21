@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "2.4.2",
+  "versionCode": 31,
+  "versionName": "2.5.0",
   "url": "https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk",
-  "notes": "• Yangilanishlar tezroq keladi\n• Klaviatura yozuv panelini to'smaydi\n• 📁 Fayllar (PDF, Word, Excel, rasm, skaner) va 🗓 Reja tuzish"
+  "notes": "• Kalitlar Google akkauntingizda saqlanadi: qayta o'rnatsangiz yoki yangi telefonda o'zi tiklanadi\n• Yangi versiya chiqishi bilan bildirishnoma keladi\n• Klaviatura yozuv panelini to'smaydi\n• 📁 Fayllar va 🗓 Reja"
 }
