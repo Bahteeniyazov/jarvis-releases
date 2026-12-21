@@ -1,9 +1,9 @@
 # Jarvis — Android uchun shaxsiy AI yordamchi
 
-**Yuklab olish sahifasi:** https://dreammebel.github.io/jarvis-releases/
+**Yuklab olish sahifasi:** https://bahteeniyazov.github.io/jarvis-releases/
 
 **To'g'ridan-to'g'ri yuklab olish (eng oxirgi versiya):**
-https://dreammebel.github.io/jarvis-releases/Jarvis.apk
+https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk
 
 ![QR kod](Jarvis-QR.png)
 
