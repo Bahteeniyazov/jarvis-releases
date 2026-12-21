@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.3.0",
+  "versionCode": 28,
+  "versionName": "2.4.0",
   "url": "https://bahteeniyazov.github.io/jarvis-releases/Jarvis.apk",
-  "notes": "• Ilova ichidan yangilanish\n• Texnik jurnal orqa fonda, ekranda faqat «Bajaryapman...»\n• Kalitni matn ichidan avtomatik ajratish"
+  "notes": "Yangi: 📁 Fayllar va 🗓 Reja\n• Rasm → PDF, PDF → Word/Excel/rasm, Word → PDF, Excel ↔ CSV/PDF/Word\n• Skaner: suratga olib PDF qilish\n• Fayl haqida so'rash: xulosa, tarjima, tekshirish\n• Rejalar: kunlik, haftalik, o'quv, biznes... Excel/Word va kalendar\n• Boshqa ilovadan «Ulashish → Jarvis»"
 }
